@@ -15,4 +15,6 @@ I build and test practical AI tooling for content and image workflows — batch 
 - [AI photo batch editors compared for 2026](https://aixhdd.com/best-ai-photo-batch-editors-2026/) — nine tools, tested on the same set
 - [Bulk AI background replacement for product photos](https://aixhdd.com/add-ai-backgrounds-bulk-product-photos/) — the workflow with the queue plus exported before/after grid
 
+- [Image SEO for batch product photos: file names, alt text, and what actually ranks](https://aixhdd.com/image-seo-batch-product-photos/) - the metadata layer every batch workflow skips
+
 Working notes, mostly for my own future reference. If a number is in here, I measured it.
